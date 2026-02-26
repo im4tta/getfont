@@ -2,7 +2,7 @@
 
 A modern web application for extracting and downloading fonts from websites for educational purposes. Built with Next.js 16, React 19, and Tailwind CSS.
 
-![FontExtract](public/placeholder-logo.svg)
+![FontExtract](public/icon.svg)
 
 ## ✨ Features
 
